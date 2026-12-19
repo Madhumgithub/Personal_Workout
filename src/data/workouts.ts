@@ -1,7 +1,14 @@
-import {DayId, WorkoutDay} from '../types/fitness';
+import { DayId, WorkoutDay } from '../types/fitness';
+
+import heroFitnessImage from '../assets/images/hero_fitness_corner_1797687647140.jpg';
+import lowerBodyImage from '../assets/images/card_lower_body_1797687646289.jpg';
+import upperBodyImage from '../assets/images/card_upper_body_1797687647166.jpg';
+import cardioWalkImage from '../assets/images/card_cardio_walk_1797687647137.jpg';
+import yogaStretchImage from '../assets/images/card_yoga_stretch_1797687647045.jpg';
+import restDayImage from '../assets/images/card_rest_day_1797687648158.jpg';
 
 export const HERO_FITNESS_IMAGE =
-  '/src/assets/images/hero_fitness_corner_1797687647140.jpg';
+  heroFitnessImage;
 
 export const WORKOUT_DAYS: WorkoutDay[] = [
   {
@@ -10,7 +17,7 @@ export const WORKOUT_DAYS: WorkoutDay[] = [
     dayName: 'Monday',
     title: 'Lower Body',
     subtitle: 'Thighs, Hips & Glutes',
-    coverImage: '/src/assets/images/card_lower_body_1797687646289.jpg',
+    coverImage: lowerBodyImage,
     surfaceTint: '#EBF2E9',
     accentTint: '#4E6F57',
     exercises: [
@@ -105,7 +112,7 @@ export const WORKOUT_DAYS: WorkoutDay[] = [
     dayName: 'Tuesday',
     title: 'Upper Body',
     subtitle: 'Arms, Shoulders & Back',
-    coverImage: '/src/assets/images/card_upper_body_1797687647166.jpg',
+    coverImage: upperBodyImage,
     surfaceTint: '#E6F1EF',
     accentTint: '#486C66',
     exercises: [
@@ -211,7 +218,7 @@ export const WORKOUT_DAYS: WorkoutDay[] = [
     dayName: 'Wednesday',
     title: 'Cardio & Flexibility',
     subtitle: 'Steady Walk & Full Stretching',
-    coverImage: '/src/assets/images/card_cardio_walk_1797687647137.jpg',
+    coverImage: cardioWalkImage,
     surfaceTint: '#F5EFE8',
     accentTint: '#6B6052',
     exercises: [
@@ -307,7 +314,7 @@ export const WORKOUT_DAYS: WorkoutDay[] = [
     dayName: 'Thursday',
     title: 'Full Body',
     subtitle: 'Balanced Strength & Walk',
-    coverImage: '/src/assets/images/hero_fitness_corner_1797687647140.jpg',
+    coverImage: heroFitnessImage,
     surfaceTint: '#E9EFEA',
     accentTint: '#4E6F57',
     exercises: [
@@ -509,7 +516,7 @@ export const WORKOUT_DAYS: WorkoutDay[] = [
     dayName: 'Saturday',
     title: 'Yoga & Flexibility',
     subtitle: 'Balance, Mobility & Calm Walk',
-    coverImage: '/src/assets/images/card_yoga_stretch_1797687647045.jpg',
+    coverImage: yogaStretchImage,
     surfaceTint: '#F3F0E7',
     accentTint: '#65624F',
     exercises: [
@@ -603,7 +610,7 @@ export const WORKOUT_DAYS: WorkoutDay[] = [
     title: 'Rest Day',
     subtitle: 'Recovery & Quiet Restoration',
     isRestDay: true,
-    coverImage: '/src/assets/images/card_rest_day_1797687648158.jpg',
+    coverImage: restDayImage,
     surfaceTint: '#EFF1EE',
     accentTint: '#5B675E',
     exercises: [],
