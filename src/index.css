@@ -1,0 +1,187 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+  --color-sage-canvas: #F6F8F5;
+  --color-sage-surface: #FFFFFF;
+  --color-sage-tint: #EAF0E8;
+  --color-sage-muted: #DCE6D8;
+  --color-sage-primary: #4E6F57;
+  --color-sage-primary-hover: #3F5C47;
+  --color-sage-ink: #1E2821;
+  --color-sage-secondary: #536357;
+  --color-sage-border: #E0E7DD;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: #F6F8F5;
+    color: #1E2821;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.pb-safe {
+  padding-bottom: max(0.75rem, env(safe-area-inset-bottom));
+}
+
+.pt-safe {
+  padding-top: env(safe-area-inset-top);
+}
+
+/* Smooth Exercise Movement Animations (pause cleanly with .anim-paused) */
+.anim-paused,
+.anim-paused * {
+  animation-play-state: paused !important;
+}
+
+@keyframes ex-squat-body {
+  0%, 100% { transform: translateY(0px); }
+  45%, 55% { transform: translateY(22px); }
+}
+
+@keyframes ex-squat-hips {
+  0%, 100% { transform: translate(0px, 0px); }
+  45%, 55% { transform: translate(-12px, 22px); }
+}
+
+@keyframes ex-leg-side {
+  0%, 100% { transform: rotate(0deg); }
+  45%, 55% { transform: rotate(-36deg); }
+}
+
+@keyframes ex-leg-kick {
+  0%, 100% { transform: rotate(0deg); }
+  45%, 55% { transform: rotate(34deg); }
+}
+
+@keyframes ex-calf-lift {
+  0%, 100% { transform: translateY(0px); }
+  45%, 55% { transform: translateY(-13px); }
+}
+
+@keyframes ex-walk-leg-a {
+  0%, 100% { transform: rotate(-20deg); }
+  50% { transform: rotate(22deg); }
+}
+
+@keyframes ex-walk-leg-b {
+  0%, 100% { transform: rotate(22deg); }
+  50% { transform: rotate(-20deg); }
+}
+
+@keyframes ex-walk-arm-a {
+  0%, 100% { transform: rotate(24deg); }
+  50% { transform: rotate(-24deg); }
+}
+
+@keyframes ex-walk-arm-b {
+  0%, 100% { transform: rotate(-24deg); }
+  50% { transform: rotate(24deg); }
+}
+
+@keyframes ex-walk-bob {
+  0%, 50%, 100% { transform: translateY(0px); }
+  25%, 75% { transform: translateY(-3px); }
+}
+
+@keyframes ex-wall-pushup {
+  0%, 100% { transform: rotate(0deg); }
+  45%, 55% { transform: rotate(15deg); }
+}
+
+@keyframes ex-arm-circle-fwd {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+@keyframes ex-arm-circle-bwd {
+  from { transform: rotate(360deg); }
+  to { transform: rotate(0deg); }
+}
+
+@keyframes ex-wall-angel-arms {
+  0%, 100% { transform: translateY(14px); }
+  50% { transform: translateY(-16px); }
+}
+
+@keyframes ex-squeeze {
+  0%, 100% { transform: scaleX(1); }
+  45%, 55% { transform: scaleX(0.84); }
+}
+
+@keyframes ex-punch-l {
+  0%, 40%, 100% { transform: translateX(0px); }
+  15%, 25% { transform: translateX(28px); }
+}
+
+@keyframes ex-punch-r {
+  0%, 50%, 90%, 100% { transform: translateX(0px); }
+  65%, 75% { transform: translateX(28px); }
+}
+
+@keyframes ex-knee-raise {
+  0%, 100% { transform: rotate(0deg); }
+  45%, 55% { transform: rotate(-78deg); }
+}
+
+@keyframes ex-march-l {
+  0%, 50%, 100% { transform: rotate(0deg); }
+  25% { transform: rotate(-68deg); }
+}
+
+@keyframes ex-march-r {
+  0%, 50%, 100% { transform: rotate(0deg); }
+  75% { transform: rotate(-68deg); }
+}
+
+@keyframes ex-side-bend {
+  0%, 100% { transform: rotate(0deg); }
+  45%, 55% { transform: rotate(22deg); }
+}
+
+@keyframes ex-side-bend-l {
+  0%, 100% { transform: rotate(0deg); }
+  45%, 55% { transform: rotate(-22deg); }
+}
+
+@keyframes ex-breath-ring {
+  0%, 100% { transform: scale(0.9); opacity: 0.45; }
+  45%, 55% { transform: scale(1.08); opacity: 0.9; }
+}
+
+@keyframes ex-shoulder-shrug {
+  0%, 100% { transform: rotate(0deg); }
+  50% { transform: rotate(360deg); }
+}
+
+@keyframes ex-gentle-sway {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-4px); }
+}
+
+@keyframes ex-hamstring-lean {
+  0%, 100% { transform: rotate(0deg); }
+  40%, 70% { transform: rotate(22deg); }
+}
+
+@keyframes ex-quad-pull {
+  0%, 100% { transform: rotate(6deg); }
+  50% { transform: rotate(12deg); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ex-anim {
+    animation: none !important;
+  }
+}

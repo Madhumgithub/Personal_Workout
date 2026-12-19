@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <rect width="512" height="512" rx="112" fill="#4E6F57"/>
+  <circle cx="256" cy="256" r="168" fill="#5D8067" opacity="0.55"/>
+  <!-- Stylized leaf / serene movement emblem -->
+  <path d="M256 128C194 168 158 232 162 308C208 296 244 268 256 226C268 268 304 296 350 308C354 232 318 168 256 128Z" fill="#F6F8F5"/>
+  <path d="M256 220V384" stroke="#F6F8F5" stroke-width="20" stroke-linecap="round"/>
+  <path d="M192 344C214 364 234 374 256 384C278 374 298 364 320 344" stroke="#DCE8DA" stroke-width="18" stroke-linecap="round" fill="none"/>
+</svg>
